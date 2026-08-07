@@ -8,5 +8,11 @@ public class Main {
         Student pee = new Student("상진영",123, "business");
         System.out.println(lee);
         System.out.println(lee.introduce());
+        Circle a = new Circle("lee", 5, 5.5);
+        System.out.println(a.max(5,6));
+        System.out.println(a.getAverage(5,6, 7));
+        System.out.println(a.isDivisible(9, 5));
+        calculater calculater = new calculater();
+        System.out.println(calculater.sum(123,123,123,132,134,2354));
     }
 }
