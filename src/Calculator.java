@@ -1,4 +1,4 @@
-public class calculater {
+public class Calculator {
     //필드
     public String name;
     public int age;
